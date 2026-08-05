@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gunaharni K S — Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:        #0F2044;
+    --navy-mid:    #1a3a6e;
+    --navy-light:  #2d5fa6;
+    --accent:      #1D4ED8;
+    --accent-soft: #DBEAFE;
+    --sidebar-bg:  #F1F5FB;
+    --body:        #111827;
+    --mid:         #4B5563;
+    --light:       #9CA3AF;
+    --rule:        #E5E7EB;
+    --gold:        #D97706;
+    --gold-bg:     #FEF3C7;
+    --white:       #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    background: #2a2a2a;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 32px 16px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--body);
+  }
+
+  .page {
+    width: 794px;
+    background: var(--white);
+    box-shadow: 0 12px 60px rgba(0,0,0,0.5);
+    display: grid;
+    grid-template-rows: auto 1fr;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: var(--navy);
+    padding: 24px 32px 20px;
+    position: relative;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .header-name {
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  .header-name span { color: #93C5FD; }
+
+  .header-role {
+    margin-top: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #93C5FD;
+  }
+
+  .header-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+  }
+
+  .header-contact span {
+    font-size: 8.5px;
+    color: #CBD5E1;
+    text-decoration: none;
+  }
+
+  .ph-divider { display: none; }
+
+  .header-visa {
+    margin-top: 10px;
+    background: rgba(217, 119, 6, 0.15);
+    border: 1px solid rgba(217, 119, 6, 0.4);
+    border-radius: 3px;
+    padding: 5px 10px;
+    font-size: 8.5px;
+    font-weight: 600;
+    color: #FCD34D;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* ── BODY GRID ── */
+  .body {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+  }
+
+  /* ── SIDEBAR ── */
+  .sidebar {
+    background: var(--sidebar-bg);
+    padding: 20px 18px;
+    border-right: 1px solid var(--rule);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .s-title {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--navy);
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .skill-group { margin-bottom: 9px; }
+
+  .skill-group-name {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--mid);
+    margin-bottom: 4px;
+  }
+
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 3px; }
+
+  .tag {
+    font-size: 7.5px;
+    font-weight: 500;
+    background: var(--white);
+    color: var(--body);
+    border: 1px solid #D1D5DB;
+    padding: 2px 6px;
+    border-radius: 3px;
+    line-height: 1.5;
+  }
+
+  .edu-item { margin-bottom: 9px; }
+  .edu-degree { font-size: 8.5px; font-weight: 600; color: var(--body); line-height: 1.4; }
+  .edu-school { font-size: 8px; color: var(--mid); margin-top: 1px; }
+  .edu-year { font-family: 'IBM Plex Mono', monospace; font-size: 7.5px; color: var(--accent); margin-top: 2px; }
+
+  .personal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 8px; }
+  .pi-label { font-size: 7px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--light); }
+  .pi-val { font-size: 8px; color: var(--body); margin-top: 1px; line-height: 1.4; }
+
+  .platform-tags { display: flex; flex-wrap: wrap; gap: 3px; }
+  .platform-tag {
+    font-size: 7.5px;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 2px 7px;
+    border-radius: 10px;
+  }
+
+  /* ── MAIN ── */
+  .main {
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .section-header {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--navy);
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--accent);
+    margin-bottom: 10px;
+  }
+
+  .summary {
+    font-size: 9px;
+    line-height: 1.7;
+    color: var(--body);
+    text-wrap: pretty;
+  }
+
+  .summary strong { font-weight: 700; color: var(--navy); }
+
+  /* Experience */
+  .exp-item { margin-bottom: 13px; }
+  .exp-item:last-child { margin-bottom: 0; }
+
+  .exp-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .exp-company {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--navy);
+    letter-spacing: -0.01em;
+  }
+
+  .exp-period {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 7.5px;
+    color: var(--light);
+    white-space: nowrap;
+  }
+
+  .exp-role {
+    font-size: 8.5px;
+    font-weight: 600;
+    color: var(--accent);
+    margin-top: 1px;
+    margin-bottom: 5px;
+    font-style: italic;
+  }
+
+  .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 3px; }
+
+  .exp-bullets li {
+    font-size: 8.5px;
+    line-height: 1.55;
+    color: var(--body);
+    padding-left: 11px;
+    position: relative;
+    text-wrap: pretty;
+  }
+
+  .exp-bullets li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 9px;
+    line-height: 1.55;
+  }
+
+  .exp-bullets li strong { font-weight: 700; color: var(--navy); }
+
+  /* Projects */
+  .project-item { margin-bottom: 10px; }
+  .project-item:last-child { margin-bottom: 0; }
+
+  .project-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 3px;
+  }
+
+  .project-name { font-size: 10px; font-weight: 700; color: var(--navy); }
+  .project-org { font-size: 7.5px; color: var(--light); }
+
+  .project-tech { display: flex; flex-wrap: wrap; gap: 3px; margin-bottom: 3px; }
+
+  .tech-tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 7px;
+    background: var(--accent-soft);
+    color: #1e40af;
+    padding: 1.5px 5px;
+    border-radius: 2px;
+    font-weight: 500;
+  }
+
+  .project-desc {
+    font-size: 8.5px;
+    line-height: 1.55;
+    color: var(--body);
+    padding-left: 11px;
+    position: relative;
+    text-wrap: pretty;
+  }
+
+  .project-desc::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 9px;
+    line-height: 1.55;
+  }
+
+  /* ── TWEAKS ── */
+  #tweaks-panel {
+    display: none;
+    position: fixed;
+    bottom: 24px; right: 24px;
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 16px 18px;
+    width: 220px;
+    z-index: 1000;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  #tweaks-panel h3 {
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: #666; margin-bottom: 12px;
+  }
+
+  .tweak-row { margin-bottom: 10px; }
+  .tweak-label { font-size: 10px; color: #aaa; margin-bottom: 4px; display: block; }
+  .tweak-options { display: flex; gap: 5px; flex-wrap: wrap; }
+
+  .tweak-btn {
+    font-size: 9px; padding: 3px 9px;
+    border-radius: 4px; border: 1px solid #333;
+    background: #252525; color: #888;
+    cursor: pointer; transition: all 0.15s;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .tweak-btn:hover { border-color: #555; color: #ddd; }
+  .tweak-btn.active { background: #1D4ED8; border-color: #1D4ED8; color: #fff; }
+
+  @media print {
+    @page { size: A4 portrait; margin: 0; }
+    html, body { background: none; padding: 0; }
+    .page { box-shadow: none; width: 210mm; }
+    #tweaks-panel { display: none !important; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-top">
+      <div>
+        <div class="header-name">GUNAHARNI <span>K S</span></div>
+        <div class="header-role">Full-Stack Developer · Frontend &amp; Backend</div>
+      </div>
+      <div class="header-contact">
+        <span>+966 511 045 256</span>
+        <span>gunaharni@gmail.com</span>
+        <span>linkedin.com/in/gunaharni-abishek-325b391a9</span>
+      <span class="ph-divider">·</span>
+      <span>github.com/gunaharni</span>
+      <span class="ph-divider">·</span>
+      <span>gunaharni.github.io</span>
+        <span>Riyadh, Saudi Arabia</span>
+      </div>
+    </div>
+    <div class="header-visa">
+      ★ &nbsp;Currently on Dependent Visa (Family Sponsorship) — Available for Immediate Iqama Transfer
+    </div>
+  </header>
+
+  <div class="body">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div>
+        <div class="s-title">Core Skills</div>
+        <div class="skill-group">
+          <div class="skill-group-name">Frontend</div>
+          <div class="skill-tags">
+            <span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Ember.js</span>
+            <span class="tag">JavaScript (ES6+)</span><span class="tag">TypeScript</span>
+            <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Tailwind CSS</span>
+            <span class="tag">SASS/SCSS</span><span class="tag">Bootstrap</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-name">Backend</div>
+          <div class="skill-tags">
+            <span class="tag">NestJS</span><span class="tag">Node.js</span><span class="tag">Python</span>
+            <span class="tag">REST API Design</span><span class="tag">gRPC</span>
+            <span class="tag">Odoo Framework</span><span class="tag">JWT Auth</span>
+            <span class="tag">Socket.io</span><span class="tag">Passport.js</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-name">Databases</div>
+          <div class="skill-tags">
+            <span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Redis</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-name">DevOps / Infra</div>
+          <div class="skill-tags">
+            <span class="tag">Docker</span><span class="tag">Azure Blob Storage</span>
+            <span class="tag">BullMQ</span><span class="tag">Git</span><span class="tag">GitLab/GitHub</span>
+            <span class="tag">RabbitMQ</span><span class="tag">OpenTelemetry</span><span class="tag">Datadog</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-name">UI Libraries</div>
+          <div class="skill-tags">
+            <span class="tag">Radix UI</span><span class="tag">Shadcn/ui</span>
+            <span class="tag">TanStack Query &amp; Table</span>
+            <span class="tag">React Hook Form</span><span class="tag">Zod</span>
+            <span class="tag">Zustand</span><span class="tag">Recharts</span><span class="tag">TipTap</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-name">Methods</div>
+          <div class="skill-tags">
+            <span class="tag">Agile/Scrum</span><span class="tag">Microservices</span>
+            <span class="tag">Code Review</span><span class="tag">API Design</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-name">Tools</div>
+          <div class="skill-tags">
+            <span class="tag">Webpack</span><span class="tag">Babel</span><span class="tag">Embroider</span>
+            <span class="tag">Turbopack</span><span class="tag">Zoho SDK</span>
+            <span class="tag">SendGrid</span><span class="tag">ImageKit</span>
+            <span class="tag">Swagger</span><span class="tag">Vitest</span><span class="tag">Winston</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="s-title">Education</div>
+        <div class="edu-item">
+          <div class="edu-degree">BSc Computer Science, Mathematics &amp; Electronics</div>
+          <div class="edu-school">Mount Carmel College, India</div>
+          <div class="edu-year">2018 – 2021</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">Higher Secondary Certificate (HSC)</div>
+          <div class="edu-school">SPJ Matriculation Hr. Sec School</div>
+          <div class="edu-year">2018</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="s-title">Personal</div>
+        <div class="personal-grid">
+          <div>
+            <div class="pi-label">DOB</div>
+            <div class="pi-val">07 Oct 2000</div>
+          </div>
+          <div>
+            <div class="pi-label">Gender</div>
+            <div class="pi-val">Female · Married</div>
+          </div>
+          <div>
+            <div class="pi-label">Languages</div>
+            <div class="pi-val">English · Tamil</div>
+          </div>
+          <div>
+            <div class="pi-label">Visa</div>
+            <div class="pi-val">Dependent (Husband's Sponsorship)</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="s-title">Platforms</div>
+        <div class="platform-tags">
+          <span class="platform-tag">Salla</span>
+          <span class="platform-tag">Odoo ERP</span>
+          <span class="platform-tag">Trendyol</span>
+          <span class="platform-tag">Zid</span>
+          <span class="platform-tag">Noon</span>
+          <span class="platform-tag">TheChefz</span>
+          <span class="platform-tag">Jahez</span>
+          <span class="platform-tag">Mrsool</span>
+          <span class="platform-tag">Midi ERP</span>
+          <span class="platform-tag">Zoho Suite</span>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <section>
+        <div class="section-header">Professional Summary</div>
+        <p class="summary">
+          Former <strong>Zoho Corporation engineer</strong> (finance suite used by millions globally), now a Full-Stack Developer with 5+ years building enterprise-grade web applications across <strong>Fintech, ERP, and SaaS e-commerce</strong> platforms. Proficient in <strong>Next.js, NestJS, TypeScript, Ember.js, and Python</strong>, with deep experience in microservices architecture, REST API design, PostgreSQL, Redis, and multi-channel integrations. Currently building a live <strong>multi-tenant enterprise PIM platform in Riyadh</strong> with 6+ Saudi e-commerce channel integrations. Available for immediate Iqama sponsorship transfer.
+        </p>
+      </section>
+
+      <section>
+        <div class="section-header">Work Experience</div>
+
+        <div class="exp-item">
+          <div class="exp-row">
+            <div class="exp-company">Juthor — Riyadh, Saudi Arabia</div>
+            <div class="exp-period">Dec 2025 – Present</div>
+          </div>
+          <div class="exp-role">Full-Stack Developer | Frontend &amp; Backend</div>
+          <ul class="exp-bullets">
+            <li>Build and maintain a <strong>multi-tenant enterprise PIM platform</strong> serving <strong>6+ regional e-commerce channels</strong> (Salla, Noon, Trendyol, Zid, Pik, Midi ERP) for catalog, inventory, and order management.</li>
+            <li>Build <strong>NestJS microservices</strong> with gRPC transport, BullMQ async queues, RabbitMQ messaging, JWT auth, and REST APIs; implement file pipelines supporting <strong>bulk CSV uploads of 1,000+ SKUs</strong>, Azure Blob Storage, ImageKit CDN, and PDF invoice/label generation via Puppeteer.</li>
+            <li>Engineer real-time features using <strong>SSE and Socket.io</strong> for live order updates, job progress tracking, and inventory synchronisation.</li>
+            <li>Develop <strong>Next.js + TypeScript</strong> frontend with TanStack Query, Zustand, Radix UI, and Tailwind CSS — building product, inventory, order, and reports dashboards.</li>
+            <li>Built <strong>Microsoft Dynamics 365 (NAMA/Business Central) ERP integration</strong> with OAuth 2.0, inventory movement sync, POS order push with cron-based status polling, and multi-tenant DB migrations.</li>
+            <li>Implemented <strong>inventory snapshot exports dashboard</strong> with real-time progress tracking (5s polling), per-location attribution, 7-day Azure SAS URL expiry, and gRPC proto extensions across the full stack.</li>
+            <li>Designed <strong>per-location buffer stock system</strong> applied at channel publishing layer across Trendyol, Salla, Noon, Mrsool, and Pik — decoupled from stored inventory and order flows.</li>
+            <li>Built <strong>variant-level product image support</strong> end-to-end: DB migrations, gRPC proto changes, backend read/write paths with parent-image fallback, and Next.js media tab redesign.</li>
+            <li>Architected <strong>Trendyol webhook health monitoring</strong> with passive-state detection, in-app notification bell, and self-service reactivation flow in channel settings UI.</li>
+            <li>Contribute to multi-tenant PostgreSQL schema design, Redis caching, and <strong>OpenTelemetry-based distributed tracing with Datadog</strong> integration.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-row">
+            <div class="exp-company">Zoho Corporation Ltd — Madurai, India</div>
+            <div class="exp-period">Oct 2021 – Apr 2025</div>
+          </div>
+          <div class="exp-role">Member Technical Staff — Frontend Developer</div>
+          <ul class="exp-bullets">
+            <li>Developed and maintained <strong>Ember.js</strong> frontend for Zoho's finance suite: <strong>Invoice, Books, Inventory, and Subscriptions</strong> — used by <strong>millions of users globally</strong>.</li>
+            <li><strong>Led Ember-Tooltip Add-on Revamp</strong>: upgraded to Ember 3.28.0, migrated <strong>1,400+ tooltips</strong> via a custom AST code-mod, added Popover support — shipped across the entire Zoho Finance suite.</li>
+            <li><strong>Revamped the Settings module</strong> across Zoho Finance products — rebuilt UI components, improved layout consistency, and resolved long-standing UX issues.</li>
+            <li>Implemented <strong>lazy loading via Embroider</strong>, reducing initial bundle size and significantly improving application load performance for millions of users.</li>
+            <li>Resolved <strong>numerous production bugs</strong> across Zoho Invoice, Books, and Inventory — improving platform stability and reducing user-reported issues.</li>
+            <li>Built <strong>Zoho Books Widgets</strong> using the Zoho SDK; integrated REST APIs with code splitting and caching strategies.</li>
+            <li>Participated in full agile cycle within a <strong>cross-functional team of 50+ engineers</strong>: stand-ups, sprint planning, code reviews, and retrospectives.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-row">
+            <div class="exp-company">ShorePoint Systems — Madurai, India</div>
+            <div class="exp-period">Oct 2020 – Oct 2021</div>
+          </div>
+          <div class="exp-role">Odoo Developer</div>
+          <ul class="exp-bullets">
+            <li>Developed and customised <strong>Odoo ERP modules</strong> using Python for sales, inventory, accounting, and CRM across <strong>5+ client businesses</strong>.</li>
+            <li>Designed custom workflows, automated actions, and email templates; trained end-users and provided post-deployment support.</li>
+          </ul>
+        </div>
+
+      </section>
+
+      <section>
+        <div class="section-header">Key Projects</div>
+
+        <div class="project-item">
+          <div class="project-row">
+            <div class="project-name">Juthor PIM Platform</div>
+            <div class="project-org">Juthor · 2025–Present</div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-tag">Next.js</span><span class="tech-tag">NestJS</span><span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">PostgreSQL</span><span class="tech-tag">Redis</span><span class="tech-tag">BullMQ</span>
+            <span class="tech-tag">gRPC</span><span class="tech-tag">Azure</span><span class="tech-tag">RabbitMQ</span><span class="tech-tag">Midi ERP</span><span class="tech-tag">OpenTelemetry</span>
+          </div>
+          <div class="project-desc">Enterprise multi-tenant PIM system handling product catalogs, real-time inventory, and order management across multiple regional e-commerce channels. Built Midi ERP (MS Dynamics 365) integration, inventory exports dashboard with 7-day SAS expiry, per-location buffer stock, variant image support, and Trendyol webhook monitoring.</div>
+        </div>
+
+        <div class="project-item">
+          <div class="project-row">
+            <div class="project-name">Ember-Tooltip Add-on Revamp</div>
+            <div class="project-org">Zoho Corporation</div>
+          </div>
+          <div class="project-tech">
+            <span class="tech-tag">Ember.js</span><span class="tech-tag">SCSS</span><span class="tech-tag">Bootstrap</span>
+            <span class="tech-tag">AST Explorer</span><span class="tech-tag">Node.js</span>
+          </div>
+          <div class="project-desc">Upgraded to Ember 3.28.0 and migrated 1,400+ tooltips to new syntax using a custom AST code-mod; added Popover support and removed i18N dependency across the Zoho Finance suite.</div>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- TWEAKS PANEL -->
+<div id="tweaks-panel">
+  <h3>Tweaks</h3>
+
+  <div class="tweak-row">
+    <span class="tweak-label">Accent Color</span>
+    <div class="tweak-options">
+      <button class="tweak-btn active" onclick="setAccent('navy',this)">Navy</button>
+      <button class="tweak-btn" onclick="setAccent('teal',this)">Teal</button>
+      <button class="tweak-btn" onclick="setAccent('slate',this)">Slate</button>
+      <button class="tweak-btn" onclick="setAccent('green',this)">Green</button>
+    </div>
+  </div>
+
+  <div class="tweak-row">
+    <span class="tweak-label">Sidebar</span>
+    <div class="tweak-options">
+      <button class="tweak-btn active" onclick="setSidebar('light',this)">Light</button>
+      <button class="tweak-btn" onclick="setSidebar('white',this)">White</button>
+      <button class="tweak-btn" onclick="setSidebar('warm',this)">Warm</button>
+    </div>
+  </div>
+
+  <div class="tweak-row">
+    <span class="tweak-label">Header</span>
+    <div class="tweak-options">
+      <button class="tweak-btn active" onclick="setHeader('navy',this)">Navy</button>
+      <button class="tweak-btn" onclick="setHeader('dark',this)">Dark</button>
+      <button class="tweak-btn" onclick="setHeader('charcoal',this)">Charcoal</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "accent": "navy",
+  "sidebar": "light",
+  "header": "navy"
+}/*EDITMODE-END*/;
+let state = {...TWEAK_DEFAULTS};
+
+const accents = {
+  navy:  { accent:'#1D4ED8', soft:'#DBEAFE', tag:'#1e40af', nav:'#0F2044' },
+  teal:  { accent:'#0D9488', soft:'#CCFBF1', tag:'#0f766e', nav:'#0F2044' },
+  slate: { accent:'#475569', soft:'#F1F5F9', tag:'#334155', nav:'#1e293b' },
+  green: { accent:'#16A34A', soft:'#DCFCE7', tag:'#15803d', nav:'#14532d' },
+};
+
+const sidebars = {
+  light: '#F1F5FB',
+  white: '#ffffff',
+  warm:  '#FAF7F4',
+};
+
+const headers = {
+  navy:    '#0F2044',
+  dark:    '#111827',
+  charcoal:'#1F2937',
+};
+
+function setAccent(key, btn) {
+  state.accent = key;
+  document.querySelectorAll('.tweak-row:nth-child(1) .tweak-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const a = accents[key];
+  document.documentElement.style.setProperty('--accent', a.accent);
+  document.documentElement.style.setProperty('--accent-soft', a.soft);
+  document.querySelectorAll('.tech-tag').forEach(el => el.style.color = a.tag);
+  syncState();
+}
+
+function setSidebar(key, btn) {
+  state.sidebar = key;
+  document.querySelectorAll('.tweak-row:nth-child(2) .tweak-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.documentElement.style.setProperty('--sidebar-bg', sidebars[key]);
+  syncState();
+}
+
+function setHeader(key, btn) {
+  state.header = key;
+  document.querySelectorAll('.tweak-row:nth-child(3) .tweak-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.documentElement.style.setProperty('--navy', headers[key]);
+  document.querySelector('.header').style.background = headers[key];
+  syncState();
+}
+
+function syncState() {
+  window.parent.postMessage({type:'__edit_mode_set_keys', edits: state}, '*');
+}
+
+window.addEventListener('message', e => {
+  if (e.data?.type === '__activate_edit_mode') document.getElementById('tweaks-panel').style.display = 'block';
+  if (e.data?.type === '__deactivate_edit_mode') document.getElementById('tweaks-panel').style.display = 'none';
+});
+window.parent.postMessage({type:'__edit_mode_available'}, '*');
+</script>
+
+</body>
+</html>
